@@ -471,5 +471,6 @@ const IMPLEMENTED = [
   'sec-password-gen','sec-password-strength','sec-pin','sec-sha256','sec-random-keys','sec-encrypt','sec-decrypt','sec-totp','sec-lock-notes','sec-redact','sec-link-check','sec-privacy-tools',
   'dev-browser-info','dev-screen','dev-touch-test','dev-color-test','dev-keyboard-test','dev-audio-test','dev-storage','dev-vibration','dev-feature-detect','dev-capabilities',
   'geo-coord-convert','geo-distance','geo-area','geo-compass','geo-location','geo-timezone','geo-measure','geo-bearings',
-  'edu-arithmetic','edu-times-table','edu-grades','edu-sci-units','edu-equations','edu-flashcards','edu-terms-dict','edu-quiz','edu-practice','edu-timer','edu-math-tools','edu-physics'
+  'edu-arithmetic','edu-times-table','edu-grades','edu-sci-units','edu-equations','edu-flashcards','edu-terms-dict','edu-quiz','edu-practice','edu-timer','edu-math-tools','edu-physics',
+  'net-speed','net-ping','net-conn-info','net-dns','net-subnet','net-site-check','net-direct-link','net-wa-link','net-user-agent','net-http-headers','net-ip-tools','net-conn-settings','dev-html-editor','dev-css-editor','dev-js-editor','dev-json-format','dev-json-validate','dev-json2csv','dev-url-codec','dev-regex','dev-color-gen','dev-markdown','dev-code-editor','dev-html-preview','dev-code-format','dev-text-convert','dev-qr-links','biz-invoice','biz-quote','biz-receipt','biz-margin','biz-tax','biz-product-list','biz-business-card','biz-price-tags','biz-product-cost','biz-price-table','biz-docs','biz-export'
 ];

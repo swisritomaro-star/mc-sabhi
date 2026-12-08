@@ -1,7 +1,7 @@
 /* MINDOX - app.js : vues, thème, rendu (Phase 1) */
 
 const App = {
-  version: '1.5.0',
+  version: '1.6.0',
   build: 'Phase 1',
 
   init() {

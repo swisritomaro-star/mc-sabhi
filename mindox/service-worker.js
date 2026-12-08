@@ -1,6 +1,6 @@
 /* MINDOX - service-worker.js : cache hors ligne (Phase 1) */
 
-const CACHE = 'mindox-v1.5.0';
+const CACHE = 'mindox-v1.6.0';
 
 const ASSETS = [
   './',
@@ -34,6 +34,7 @@ const ASSETS = [
   './js/lib/fontkit.js',
   './js/pdfkit.js',
   './js/pdfcrypto.js',
+  './js/bizkit.js',
   './assets/fonts/cairo.ttf',
   './assets/fonts/amiri.ttf',
   './assets/fonts/cairo-arabic.woff2',

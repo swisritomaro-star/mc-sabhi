@@ -1,0 +1,7 @@
+mindox-apk/assets/
+mindox-apk/*.apk
+mindox-apk/*.idsig
+mindox-apk/compiled.zip
+mindox-apk/classes/
+mindox-apk/dex/
+mindox-apk/src-gen/
