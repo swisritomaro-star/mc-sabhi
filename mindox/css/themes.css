@@ -1,0 +1,57 @@
+/* MINDOX - themes.css : couleurs, thèmes sombre/clair, accents */
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('../assets/fonts/cairo-arabic.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('../assets/fonts/cairo-latin-ext.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('../assets/fonts/cairo-latin.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root[data-accent='blue']   { --accent: #2f6bff; --accent2: #22d3ee; }
+:root[data-accent='cyan']   { --accent: #22d3ee; --accent2: #2f6bff; }
+:root[data-accent='purple'] { --accent: #a855f7; --accent2: #6366f1; }
+:root[data-accent='green']  { --accent: #34d399; --accent2: #22d3ee; }
+:root[data-accent='orange'] { --accent: #fb923c; --accent2: #f43f5e; }
+
+:root[data-theme='dark'] {
+  --bg0: #04070f;
+  --bg1: #07101f;
+  --bg2: #0b1930;
+  --card: rgba(148, 180, 255, 0.06);
+  --card-border: rgba(148, 180, 255, 0.14);
+  --card-strong: rgba(13, 24, 46, 0.92);
+  --text: #eaf1ff;
+  --text-dim: #93a5c8;
+  --shadow: rgba(0, 0, 0, 0.5);
+  --glow: color-mix(in srgb, var(--accent) 55%, transparent);
+  --nav-bg: rgba(6, 12, 26, 0.85);
+}
+
+:root[data-theme='light'] {
+  --bg0: #eef2fb;
+  --bg1: #e4eaf8;
+  --bg2: #ffffff;
+  --card: rgba(255, 255, 255, 0.72);
+  --card-border: rgba(23, 45, 99, 0.12);
+  --card-strong: rgba(255, 255, 255, 0.96);
+  --text: #101d38;
+  --text-dim: #5b6c8f;
+  --shadow: rgba(30, 50, 100, 0.15);
+  --glow: color-mix(in srgb, var(--accent) 35%, transparent);
+  --nav-bg: rgba(255, 255, 255, 0.88);
+}

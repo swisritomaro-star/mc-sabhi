@@ -1,0 +1,21 @@
+/* MINDOX - responsive.css : adaptation petits et grands écrans */
+
+@media (max-width: 380px) {
+  .sgrid { grid-template-columns: repeat(2, 1fr); }
+  .logo { font-size: 36px; }
+  .services { grid-template-columns: 1fr 1fr; }
+  .svc { font-size: 12px; }
+}
+
+@media (min-width: 640px) {
+  #view { padding-top: 24px; }
+  .sgrid { grid-template-columns: repeat(4, 1fr); }
+  .tlist { display: grid; grid-template-columns: 1fr 1fr; }
+  .set-actions { flex-direction: row; }
+  .set-actions .btn { flex: 1; }
+}
+
+@media (min-width: 900px) {
+  .sgrid { grid-template-columns: repeat(5, 1fr); }
+  #bnav { max-width: 560px; margin: 0 auto; border-radius: 22px 22px 0 0; left: 0; right: 0; }
+}
