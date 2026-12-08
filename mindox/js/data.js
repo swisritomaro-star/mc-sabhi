@@ -469,5 +469,7 @@ const IMPLEMENTED = [
   'video-snapshot','video-extract-frames',
   'video-cut','video-clip','video-speed','video-compress','video-merge','video-to-gif','video-extract-audio',
   'sec-password-gen','sec-password-strength','sec-pin','sec-sha256','sec-random-keys','sec-encrypt','sec-decrypt','sec-totp','sec-lock-notes','sec-redact','sec-link-check','sec-privacy-tools',
-  'dev-browser-info','dev-screen','dev-touch-test','dev-color-test','dev-keyboard-test','dev-audio-test','dev-storage','dev-vibration','dev-feature-detect','dev-capabilities'
+  'dev-browser-info','dev-screen','dev-touch-test','dev-color-test','dev-keyboard-test','dev-audio-test','dev-storage','dev-vibration','dev-feature-detect','dev-capabilities',
+  'geo-coord-convert','geo-distance','geo-area','geo-compass','geo-location','geo-timezone','geo-measure','geo-bearings',
+  'edu-arithmetic','edu-times-table','edu-grades','edu-sci-units','edu-equations','edu-flashcards','edu-terms-dict','edu-quiz','edu-practice','edu-timer','edu-math-tools','edu-physics'
 ];

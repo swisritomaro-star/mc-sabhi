@@ -20,6 +20,7 @@ const ASSETS = [
   './js/avkit.js',
   './js/videokit.js',
   './js/seckit.js',
+  './js/geokit.js',
   './js/lib/gif.js',
   './js/lib/gif.worker.js',
   './js/lib/qrcode.js',

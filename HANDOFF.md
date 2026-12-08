@@ -73,13 +73,11 @@ puppeteer-core + Chrome live in `~/pptr` (chrome at /usr/bin/google-chrome). The
 
 ## Status (as of this push)
 
-Implemented & tested: **121 tools** wired in `js/data.js` IMPLEMENTED.
-- images 13/15, pdf 14/15, video 15/15, files 15/15, qr 12/12, calc 15/15, text 15/15, security 12/12, device 10/10.
-- WRITTEN BUT NOT WIRED OR TESTED (files exist under tools/, need IMPLEMENTED entries + tests):
- - geo (8): geo-coord-convert geo-distance geo-area geo-compass geo-location geo-timezone geo-measure geo-bearings (needs `js/geokit.js` in index.html + SW ASSETS , file exists, not yet wired)
- - education (12): edu-arithmetic edu-times-table edu-grades edu-sci-units edu-equations edu-flashcards edu-terms-dict edu-quiz edu-practice edu-timer edu-math-tools edu-physics
+Implemented & tested: **141 tools** wired in `js/data.js` IMPLEMENTED.
+- images 13/15, pdf 14/15, video 15/15, files 15/15, qr 12/12, calc 15/15, text 15/15, security 12/12, device 10/10, geo 8/8, education 12/12.
+- geo + education now fully wired and tested: `js/geokit.js` is loaded from index.html + service-worker.js ASSETS; functional tests in `tests/e2e-geo-edu.js` (16 checks, all green); full `tests/e2e.js` sweep green over all 141 implemented tools (single-view, unique ids, no pageerrors).
 - REMAINING (not started): network (12: net-speed net-ping net-conn-info net-dns net-subnet net-site-check net-direct-link net-wa-link net-user-agent net-http-headers net-ip-tools net-conn-settings , several are inherently online; label them "needs internet" like sec-link-check), dev (15), business (12), ai phase 5 (8: ai-bg-remove ai-ocr ai-classify ai-speech2text ai-text-process ai-creator-tools ai-summarize ai-model-manager) + img-bg-remove img-enhance pdf-ocr (phase 5 leftovers in images/pdf).
-- Total remaining: 70 tool ids = 50 to write (network 12, dev 15, business 12, ai 8, img-bg-remove, img-enhance, pdf-ocr) + 20 written-but-unwired (geo 8, education 12). TOOLS table has 191 ids, 121 wired in IMPLEMENTED.
+- Total remaining: 50 tool ids (network 12, dev 15, business 12, ai 8, img-bg-remove, img-enhance, pdf-ocr). TOOLS table has 191 ids, 141 wired in IMPLEMENTED.
 
 ## Release cadence expected by main
 
