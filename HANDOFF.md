@@ -1,7 +1,7 @@
 # MINDOX , Developer Handoff
 
 Super-tools Android app (offline-first WebView app + PWA). Owner: Abderrahmane Sabhi (Arabic-first; app is ar/en bilingual, Arabic default).
-This branch (`mindox-dev`) holds the full source. Releases (APK + source zip) are published on this repo's Releases page as tags; latest shipped: **app v1.6.0 = tag v1.9.0** (180 tools), versionCode 7.
+This branch (`mindox-dev`) holds the full source. Releases (APK + source zip) are published on this repo's Releases page as tags; latest shipped: **app v1.7.0 = tag v2.0.0** (all 191 tools), versionCode 8.
 
 ## Layout
 
@@ -82,3 +82,10 @@ Implemented & tested: **141 tools** wired in `js/data.js` IMPLEMENTED.
 ## Release cadence expected by main
 
 Finish ALL phases (the user asked for completion overnight). Each shipped version = its own GitHub tag + verified links report to the main agent, with a one-line summary of total implemented tools by section. Phase 4 (network/security/dev/education/business/geo/device) ships as one version when all its 81 tools are done and tested; phase 5 (AI) as another.
+
+
+## Phase 5 (shipped: app v1.7.0, versionCode 8, tag v2.0.0) - 191/191 tools
+- `js/aikit.js` (AiKit): bundled offline OCR (tesseract.js 5.1.1 + core in `js/lib/tcore`, `ara`/`eng` fast traineddata in `js/lib/tessdata`, gz), algorithmic bg removal (flood fill from edges), canvas enhance, extractive summarizer (ar+en), text ops, creator templates, optional models via transformers.js 2.17.2 (`js/lib/transformers.min.js`, models fetched from HuggingFace only after user consent, cached by SW).
+- Models (real sizes checked): vit-base ~88MB (ai-classify), whisper-tiny ~41MB (ai-speech2text file mode). DistilBART was dropped: ~280MB, too big.
+- Honest limits: bg removal is NOT a neural matting model, works best on solid backgrounds; OCR drops characters on tiny/low-quality text; Web Speech live mode needs internet; models need internet once.
+- Tests: `tests/e2e-ai.js` (real model downloads, ~6 min; run in background with setsid + log, NODE_PATH=~/pptr/node_modules).

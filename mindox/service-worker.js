@@ -1,6 +1,6 @@
 /* MINDOX - service-worker.js : cache hors ligne (Phase 1) */
 
-const CACHE = 'mindox-v1.6.0';
+const CACHE = 'mindox-v1.7.0';
 
 const ASSETS = [
   './',
@@ -35,6 +35,16 @@ const ASSETS = [
   './js/pdfkit.js',
   './js/pdfcrypto.js',
   './js/bizkit.js',
+  './js/lib/tesseract.min.js',
+  './js/lib/worker.min.js',
+  './js/lib/transformers.min.js',
+  './js/lib/tcore/tesseract-core-simd-lstm.wasm.js',
+  './js/lib/tcore/tesseract-core-simd-lstm.wasm',
+  './js/lib/tcore/tesseract-core-lstm.wasm.js',
+  './js/lib/tcore/tesseract-core-lstm.wasm',
+  './js/lib/tessdata/eng.traineddata.gz',
+  './js/lib/tessdata/ara.traineddata.gz',
+  './js/aikit.js',
   './assets/fonts/cairo.ttf',
   './assets/fonts/amiri.ttf',
   './assets/fonts/cairo-arabic.woff2',
@@ -64,7 +74,11 @@ self.addEventListener('fetch', e => {
     caches.match(e.request, { ignoreSearch: true }).then(hit => {
       if (hit) return hit;
       return fetch(e.request).then(res => {
-        if (res.ok && new URL(e.request.url).origin === location.origin) {
+        const host = new URL(e.request.url).hostname;
+        /* نماذج الذكاء الاصطناعي ومكتبات CDN: ملفات ثابتة — خزّنها لتعمل دون اتصال بعد التنزيل */
+        const cacheable = res.ok && (new URL(e.request.url).origin === location.origin
+          || /(^|\.)(huggingface\.co|cdn\.jsdelivr\.net)$/.test(host));
+        if (cacheable) {
           const copy = res.clone();
           caches.open(CACHE).then(c => c.put(e.request, copy));
         }
