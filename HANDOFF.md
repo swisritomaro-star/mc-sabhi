@@ -1,7 +1,7 @@
 # MINDOX , Developer Handoff
 
 Super-tools Android app (offline-first WebView app + PWA). Owner: Abderrahmane Sabhi (Arabic-first; app is ar/en bilingual, Arabic default).
-This branch (`mindox-dev`) holds the full source. Releases (APK + source zip) are published on this repo's Releases page as tags; latest shipped: **app v1.5.0 = tag v1.8.0** (99 tools), versionCode 6.
+This branch (`mindox-dev`) holds the full source. Releases (APK + source zip) are published on this repo's Releases page as tags; latest shipped: **app v1.6.0 = tag v1.9.0** (180 tools), versionCode 7.
 
 ## Layout
 
@@ -38,7 +38,7 @@ Output: `~/mindox-apk/MINDOX.apk`. `build.sh` rsyncs `~/mindox/` into `mindox-ap
 2. `mindox/service-worker.js` → `const CACHE = 'mindox-vX.Y.Z'` (cache-busts the PWA)
 3. `mindox-apk/AndroidManifest.xml` → increment `versionCode` (int) and set `versionName="X.Y.Z"`
 
-GitHub tags run AHEAD of app versions (app v1.3.0 = tag v1.6.0, v1.4.0 = v1.7.0, v1.5.0 = v1.8.0). Check existing tags, use the next one. Next planned: app v1.6.0 / versionCode 7 = tag v1.9.0.
+GitHub tags run AHEAD of app versions (app v1.3.0 = tag v1.6.0, v1.4.0 = v1.7.0, v1.5.0 = v1.8.0). Check existing tags, use the next one. Next planned: app v1.7.0 / versionCode 8 = tag v2.0.0.
 
 ## Release flow (established, follow it)
 
